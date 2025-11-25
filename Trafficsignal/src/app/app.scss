@@ -1,0 +1,28 @@
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  background: linear-gradient(135deg, #eef2f3, #dfe9f3);
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.signal-text {
+  font-size: 20px;
+  font-weight: 500;
+}
+.text-red {
+    color : red;
+}
+.text-yellow {
+    color : rgb(222, 199, 25);
+}
+.text-green {
+    color :green;
+}

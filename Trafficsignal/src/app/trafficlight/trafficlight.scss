@@ -1,0 +1,53 @@
+.signal-box {
+  width: 140px;
+  padding: 25px;
+  background: #2f3542;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.light {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  opacity: 0.3;
+  transition: 0.3s;
+}
+
+.red { background: #ff3b30; }
+.yellow { background: #ffcc00; }
+.green { background: #4cd964; }
+
+.active {
+  opacity: 1;
+  box-shadow: 0 0 18px white;
+}
+
+.next-btn {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  background: #7da1c5;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.2s;
+
+  align-self:center;
+}
+
+.next-btn:hover {
+  background: #5a738b;
+}
+.button-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* centers horizontally */
+  margin-top: 20px;
+  gap: 15px;             /* space between Manual & Auto buttons */
+}
+
+

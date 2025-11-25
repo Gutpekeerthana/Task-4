@@ -1,0 +1,20 @@
+
+<div class="container">
+
+  <h1>Traffic Signal System</h1>
+
+  <app-trafficlight
+      [signals]="trafficColors"
+      (signalChanged)="showSignal($event)">
+  </app-trafficlight>
+
+  <p class="signal-text">
+    Current Signal: <span [ngClass]="{
+    'text-red' : current === 'red',
+    'text-yellow' : current === 'yellow',
+    'text-green' : current === 'green',
+     }" >{{ current }}</span>
+  </p>
+
+</div>
+
